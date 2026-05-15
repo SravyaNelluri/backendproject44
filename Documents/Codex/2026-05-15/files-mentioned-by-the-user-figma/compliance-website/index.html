@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compliance Research Analysts</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="Logo">
+          <img src="Assets - Images & Icons/Logo.png" alt="Logo" />
+        </a>
+
+        <div class="nav-links">
+          <a class="active" href="#">Home</a>
+          <a href="#">About Us</a>
+          <a href="#">Our Services</a>
+          <a href="#">Pricing</a>
+          <a href="#">FAQ</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <a class="contact-button" href="#">
+          <img src="Assets - Images & Icons/Contact-icon.png" alt="" />
+          <span>Contact Us</span>
+        </a>
+
+        <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <img src="Assets - Images & Icons/Menu.png" alt="" />
+        </button>
+      </nav>
+
+      <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <div class="mobile-menu-backdrop" data-close-menu></div>
+        <aside class="mobile-menu-panel" aria-label="Mobile navigation">
+          <div class="mobile-menu-head">
+            <img src="Assets - Images & Icons/Logo.png" alt="Logo" />
+            <button class="mobile-menu-close" type="button" aria-label="Close menu" data-close-menu>×</button>
+          </div>
+
+          <nav class="mobile-menu-links" aria-label="Mobile navigation">
+            <a class="active" href="#"><img src="Assets - Images & Icons/Home.png" alt="" />Home</a>
+            <a href="#"><img src="Assets - Images & Icons/AboutUs.png" alt="" />About Us</a>
+            <a href="#"><img src="Assets - Images & Icons/Our Services.png" alt="" />Our Services</a>
+            <a href="#"><img src="Assets - Images & Icons/Pricing.png" alt="" />Pricing</a>
+            <a href="#"><img src="Assets - Images & Icons/FAQ.png" alt="" />FAQ</a>
+            <a href="#"><img src="Assets - Images & Icons/Contact.png" alt="" />Contact</a>
+          </nav>
+
+          <a class="mobile-panel-contact" href="#">Contact Us</a>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-copy">
+          <h1>
+            <span>Simplifying</span>
+            <span class="accent-wrap">Compliance</span>
+            <span>For</span>
+            <span>Research Analysts</span>
+          </h1>
+
+          <p>
+            Stay Focused On Your Insights-We'll Handle The Compliance. Our Expert
+            Solutions Ensure Your Research Practices Meet Every Regulatory
+            Requirement With Confidence And Ease
+          </p>
+
+          <ul class="check-list" aria-label="Compliance benefits">
+            <li>
+              <img src="Assets - Images & Icons/check-sign.png" alt="" />
+              <span>End-To-End Compliance Support</span>
+            </li>
+            <li>
+              <img src="Assets - Images & Icons/check-sign.png" alt="" />
+              <span>Regulatory Filings Made Simple</span>
+            </li>
+            <li>
+              <img src="Assets - Images & Icons/check-sign.png" alt="" />
+              <span>Tailored Solutions For Independent Analysts &amp; Firms</span>
+            </li>
+          </ul>
+
+          <div class="hero-actions">
+            <a class="primary-action" href="#">Get Started</a>
+            <a class="secondary-action" href="#">Book A Consultation</a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <img src="Assets - Images & Icons/Banner Image.png" alt="" />
+        </div>
+      </section>
+
+      <section class="why-section">
+        <img class="why-vector-bottom" src="Assets - Images & Icons/Vector1.png" alt="" />
+
+        <div class="why-left">
+          <h2>
+            <span>Why <strong>Compliance Matters</strong></span>
+            <span>For Research Analysts</span>
+          </h2>
+          <img class="curl-vector" src="Assets - Images & Icons/Vector2.png" alt="" />
+          <img class="section-illustration" src="Assets - Images & Icons/Section2-Image.png" alt="" />
+        </div>
+
+        <div class="why-right">
+          <p class="why-intro">
+            In Today's Regulatory Environment, Even A Small Oversight Can Lead To
+            Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research
+            Analysts And Firms Navigate Complex Compliance Requirements So They Can
+            Focus On Delivering High-Quality Research Without Worry.
+          </p>
+
+          <div class="feature-card">
+            <img src="Assets - Images & Icons/Regulatory Clarity.png" alt="" />
+            <div>
+              <h3>Regulatory Clarity</h3>
+              <p>We Decode Complex Compliance Rules Into Simple, Actionable Steps.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img src="Assets - Images & Icons/Hassle-Free Filings Clarity.png" alt="" />
+            <div>
+              <h3>Hassle-Free Filings Clarity</h3>
+              <p>From Registration To Ongoing Reporting-We Manage It End-To-End.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <img src="Assets - Images & Icons/Risk Protection.png" alt="" />
+            <div>
+              <h3>Risk Protection</h3>
+              <p>Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const menuToggle = document.querySelector(".mobile-menu-toggle");
+      const mobileMenu = document.querySelector(".mobile-menu");
+      const closeMenuButtons = document.querySelectorAll("[data-close-menu]");
+
+      function setMobileMenu(open) {
+        mobileMenu.classList.toggle("is-open", open);
+        mobileMenu.setAttribute("aria-hidden", String(!open));
+        menuToggle.setAttribute("aria-expanded", String(open));
+        document.body.classList.toggle("menu-open", open);
+      }
+
+      menuToggle.addEventListener("click", () => setMobileMenu(true));
+      closeMenuButtons.forEach((button) => {
+        button.addEventListener("click", () => setMobileMenu(false));
+      });
+    </script>
+  </body>
+</html>
